@@ -68,7 +68,6 @@ The final deliverable is an **interactive Power BI dashboard** that presents the
 ## 📊 Power BI Dashboard Snapshots  
 Below are the dashboard visualizations created for this project, included here for reference.  
 
-## 📊 Power BI Dashboard Snapshots  
 
 ### Page 1: Ordering Patterns & Customer Segmentation  
 This page highlights overall ordering trends and customer activity.  
