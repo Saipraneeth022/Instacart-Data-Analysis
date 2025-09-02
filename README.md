@@ -2,6 +2,8 @@
 
 This project showcases a complete **end-to-end data analysis** of the Instacart dataset, covering the journey from **raw data to insights and interactive visualizations.** The goal was to explore customer behavior, product demand, and ordering trends to generate business-driven insights.
 
+
+
 Using **SQL, Python, Excel, and Power BI** cleaned, modeled, and analyzed the data across multiple tables. The analysis highlights:
 
 **Ordering patterns** (peak days, hours, and reorder frequency).
@@ -117,4 +119,8 @@ This page focuses on category-level trends across departments and aisles.
 
 Overall, this project strengthened my skills in **SQL, Power BI, and data storytelling**, while also giving me real-world exposure to handling **large-scale, complex datasets**.  
 
+## Dataset
+The Instacart dataset is too large to upload to GitHub.  
+You can download it from the official Kaggle page:  
+[Instacart Market Basket Analysis Dataset](https://www.kaggle.com/c/instacart-market-basket-analysis/data)
 
